@@ -1,6 +1,7 @@
-[PDF](cpp-to-duckling.pdf) · [Source](cpp-to-duckling.md)
+[Cheatsheet PDF](cheatsheet.pdf)
 
-```sh
-pandoc cpp-to-duckling.md -f gfm -t html5 |
-  SOURCE_DATE_EPOCH=0 PYTHONHASHSEED=0 weasyprint -e utf-8 - cpp-to-duckling.pdf
-```
+![Page 1](page-1.png)
+
+![Page 2](page-2.png)
+
+![Page 3](page-3.png)

@@ -6,7 +6,7 @@
 
 | Task | C++23 | duckc 0.3-alpha |
 |---|---|---|
-| Double an integer | `#include <bits/stdc++.h>`<br>`using namespace std;`<br>`int main() {`<br>`    long long x;`<br>`    cin >> x;`<br>`    cout << 2*x << '\n';`<br>`}` | `import exp.io as input;`<br>`fun main() -> i64 = {`<br>`    let x = input.readI64();`<br>`    print(2 * x);`<br>`    return 0;`<br>`}` |
+| Double an integer | `#include <bits/stdc++.h>`<br>`using namespace std;`<br>`int main() {`<br>`    long long x;`<br>`    cin >> x;`<br>`    cout << 2*x << '\n';`<br>`}` | `import exp.io.*;`<br>`fun main() -> i64 = {`<br>`    let x = readI64();`<br>`    print(2 * x);`<br>`    return 0;`<br>`}` |
 | Save as | `main.cpp` | `main.dk` |
 | Compile locally | `g++ -std=c++23 -O2 main.cpp -o main` | `duckc compile_package main.dk -O 2 -o main` |
 | Run locally | `./main` | `./duck_build/main` |
@@ -62,15 +62,15 @@
 | Task | C++23 | duckc 0.3-alpha |
 |---|---|---|
 | Fast C++ streams | `ios::sync_with_stdio(false);`<br>`cin.tie(nullptr);` | — |
-| Read an int | `cin >> n;` | `let n = input.readI32();` |
-| Read a long long | `cin >> x;` | `let x = input.readI64();` |
-| Read a floating-point number | `cin >> x;` | `let x = input.readF64();` |
-| Read a word | `cin >> s;` | `var s = input.readWord();` |
-| Read a line | `getline(cin, s);` | `var s = input.readLine();` |
-| Read one raw character | `cin.get(c);` | `let c = input.readChar();` |
+| Read an int | `cin >> n;` | `let n = readI32();` |
+| Read a long long | `cin >> x;` | `let x = readI64();` |
+| Read a floating-point number | `cin >> x;` | `let x = readF64();` |
+| Read a word | `cin >> s;` | `var s = readWord();` |
+| Read a line | `getline(cin, s);` | `var s = readLine();` |
+| Read one raw character | `cin.get(c);` | `let c = readChar();` |
 | Print an integer on a line | `cout << n << '\n';` | `print(n);` |
 | Print text on a line | `cout << "YES\n";` | `print("YES\n");` |
-| Format three decimal places | `format("{:.3f}", x)` | `input.formatF64(x, 3)` |
+| Format three decimal places | `format("{:.3f}", x)` | `formatF64(x, 3)` |
 | Print two values | `cout << a << ' ' << b << '\n';` | `print(f"{a} {b}\n");` |
 
 ## Functions and records
