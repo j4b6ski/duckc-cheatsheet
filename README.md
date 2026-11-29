@@ -1,7 +1,9 @@
-[Cheatsheet PDF](cheatsheet.pdf)
+# C++ vs Duckling cheatsheet
 
-![Page 1](page-1.png)
+`duckc 0.3.2-alpha-oij` (`cd0337c90`, 2026-11-26)
 
-![Page 2](page-2.png)
+[Markdown](cheatsheet.md) | [PDF](cheatsheet.pdf)
 
-![Page 3](page-3.png)
+[![Page 1](page-1.png)](cheatsheet.pdf)
+
+[![Page 2](page-2.png)](cheatsheet.pdf)
