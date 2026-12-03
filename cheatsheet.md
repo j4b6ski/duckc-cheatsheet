@@ -1,4 +1,4 @@
-# C++ ↔ Duckling 0.3.2-alpha-oij <span class="edition">Cheatsheet v0.1</span>
+# C++ ↔ Duckling 0.3.2-alpha-oij <span class="edition">Cheatsheet v0.2</span>
 
 `Duckling-0.3.2-ao.zip` · `cd0337c90` · 2026-11-26
 
@@ -6,7 +6,7 @@
 
 | Example | C++ | Duckling |
 |---|---|---|
-| Simple program | `#include <bits/stdc++.h>`<br>`using namespace std;`<br>`int main() {`<br>`    long long x; cin >> x;`<br>`    cout << 2 * x << '\n';`<br>`}` | `import exp.io.*;`<br><br>`fun main() = {`<br>`    let x = readI64();`<br>`    print(2 * x);`<br>`}` |
+| Simple program | `#include <bits/stdc++.h>`<br>`using namespace std;`<br>`int main() {`<br>`    long long x; cin >> x;`<br>`    cout << 2 * x << '\n';`<br>`}` | `import exp.io.*;`<br><br>`fun main() = {`<br>`    var x = readI64();`<br>`    print(2 * x);`<br>`}` |
 | Compile | `g++ -std=c++23 -O3 main.cpp -o main` | `duckc compile_package main.dk -O 3 -o main` |
 | Run | `./main` | `./duck_build/main` |
 
@@ -33,11 +33,11 @@
 
 | Example | C++ | Duckling |
 |---|---|---|
-| Read an int | `int n; cin >> n;` | `let n = readI32();` |
-| Read a double | `double x; cin >> x;` | `let x = readF64();` |
+| Read an int | `int n; cin >> n;` | `var n = readI32();` |
+| Read a double | `double x; cin >> x;` | `var x = readF64();` |
 | Read a word | `string s; cin >> s;` | `var s = readWord();` |
 | Read a line (newline pending) | `cin.ignore(); getline(cin, s);` | `s = readLine();` |
-| Read a character | `char c; cin.get(c);` | `let c = readChar();` |
+| Read a character | `char c; cin.get(c);` | `var c = readChar();` |
 | Print text and values | `cout << "YES " << a << ' ' << b << '\n';` | `print(f"YES {a} {b}\n");` |
 | Three decimal places | `cout << fixed << setprecision(3) << x;` | `print(formatF64(x, 3));` |
 
@@ -88,7 +88,7 @@
 | Length | `v.size()` | `v.length()` |
 | Change an element | `v[i] = x;` | `v.at(i) = x;` |
 | Fill with n copies of x | `vector<int> v(n, x);` | *No fill constructor.* |
-| Take the last element | `int x = v.back(); v.pop_back();` | `let x = v.pop();` |
+| Take the last element | `int x = v.back(); v.pop_back();` | `var x = v.pop();` |
 | Copy | `auto w = v;` | `var w = copy v;` |
 | Move | `auto w = move(v);` | `var w = move v;` |
 
@@ -147,12 +147,12 @@
 |---|---|---|
 | Headers / import | `<stack>` <span class="sep">•</span> `<queue>` | `import exp.containers.*;` |
 | Stack | `stack<int> st;` | `var st: Stack[i32];` |
-| Pop the top | `int x = st.top(); st.pop();` | `let x = st.pop();` |
+| Pop the top | `int x = st.top(); st.pop();` | `var x = st.pop();` |
 | FIFO queue | `queue<int> q;` | `var q: Queue[i32];` |
-| Pop the front | `int x = q.front(); q.pop();` | `let x = q.pop();` |
+| Pop the front | `int x = q.front(); q.pop();` | `var x = q.pop();` |
 | While nonempty | `while (!q.empty())` | `while (not q.isEmpty())` |
 | Min-heap | `priority_queue<int, vector<int>,`<br>`               greater<int>> h;` | `var h: PriorityQueue[i32];` |
-| Pop the minimum | `int x = h.top(); h.pop();` | `let x = h.pop();` |
+| Pop the minimum | `int x = h.top(); h.pop();` | `var x = h.pop();` |
 | Max-heap | `priority_queue<int> h;` | *No bundled max-heap.* |
 
 ## Double-ended queues
@@ -161,8 +161,8 @@
 |---|---|---|
 | Deque | `deque<int> d;` | `var d: Deque[i32];` |
 | Push front / back | `d.push_front(x);` <span class="sep">•</span> `d.push_back(x);` | `d.pushFront(x);` <span class="sep">•</span> `d.pushBack(x);` |
-| Pop front | `int x = d.front(); d.pop_front();` | `let x = d.popFront();` |
-| Pop back | `int x = d.back(); d.pop_back();` | `let x = d.popBack();` |
+| Pop front | `int x = d.front(); d.pop_front();` | `var x = d.popFront();` |
+| Pop back | `int x = d.back(); d.pop_back();` | `var x = d.popBack();` |
 
 ## Maps and sets
 
@@ -208,12 +208,12 @@
 |---|---|---|
 | Import null helpers | — | `import exp.containers.*;` |
 | Node | `struct Node { int x; Node* next; };` | `class Node { x: i32; next: ptr mut Node; }` |
-| Address of a node | `Node* p = &node;` | `let p = ptrof node;` |
+| Address of a node | `Node* p = &node;` | `var p = ptrof node;` |
 | Empty head | `Node* head = nullptr;` | `var head: ptr mut Node;` |
 | Test for null | `head == nullptr` | `pointers[mut Node].isNull(head)` |
 | Reset to null | `head = nullptr;` | `head = pointers[mut Node].null();` |
 | Allocate and prepend a node | `head = new Node{x, head};` | `head = boxAlloc[Node](Node(x, head));` |
-| Unlink the first node | `auto old = head;`<br>`head = old->next;` | `let old = head;`<br>`head = (*old).next;` |
+| Unlink the first node | `auto old = head;`<br>`head = old->next;` | `var old = head;`<br>`head = (*old).next;` |
 | Free the unlinked node | `delete old;` | `boxFree[Node](old);` |
 | Owning pointer | `auto p = make_unique<Node>(x, head);` | `var p: box Node = new Node(x, head);` |
 
