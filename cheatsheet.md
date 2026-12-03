@@ -1,6 +1,6 @@
-# C++ ↔ Duckling 0.3.2-alpha-oij <span class="edition">Cheatsheet v0.2</span>
+# Duckling cheatsheet <span class="edition">Updated 2026-12-04</span>
 
-`Duckling-0.3.2-ao.zip` · `cd0337c90` · 2026-11-26
+`duckc 0.3.2-alpha-oij (cd0337c90 2026-11-26)`
 
 ## First program
 

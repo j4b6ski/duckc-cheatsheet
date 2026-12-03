@@ -1,4 +1,4 @@
-# C++ vs Duckling cheatsheet
+# Duckling cheatsheet
 
 `duckc 0.3.2-alpha-oij` (`cd0337c90`, 2026-11-26)
 
