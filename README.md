@@ -1,6 +1,6 @@
 # Duckling cheatsheet
 
-`duckc 0.3.2-alpha-oij` (`cd0337c90`, 2026-11-26)
+`duckc 0.3.2-alpha-oij` ([`cd0337c90`](https://github.com/ducktype-org/duckling/tree/cd0337c90), 2026-11-26)
 
 [Markdown](cheatsheet.md) | [PDF](cheatsheet.pdf)
 
